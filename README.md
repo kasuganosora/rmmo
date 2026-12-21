@@ -6,7 +6,7 @@ Art, audio, fonts, and packs live in an **external content root** (not in git, n
 
 ## License
 
-MIT for the source in this repo. Third-party art is **not** included and must not be pushed to GitHub.
+MITNC-1.0 (`LicenseRef-MITNC-1.0`) for the source in this repo. Third-party art is **not** included and must not be pushed to GitHub.
 
 ## Content root
 

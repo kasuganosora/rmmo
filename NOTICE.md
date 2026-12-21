@@ -1,6 +1,6 @@
 # NOTICE — what this repository does and does not ship
 
-This GitHub repository is **source code only** (MIT). It does **not** include
+This GitHub repository is **source code only** (MITNC-1.0, `LicenseRef-MITNC-1.0`). It does **not** include
 game art, audio, fonts, JSON catalogs, or content packs.
 
 ## Do not commit
